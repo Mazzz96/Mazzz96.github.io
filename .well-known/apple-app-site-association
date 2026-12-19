@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "QP36ZM7QN9.com.mazzygames.app",
+        "appIDs": [
+          "QP36ZM7QN9.com.mazzygames.app"
+        ],
+        "paths": [
+          "/mazzy-games/join/*"
+        ],
+        "components": [
+          {
+            "/": "/mazzy-games/join/*",
+            "comment": "Party invite links"
+          }
+        ]
+      }
+    ]
+  }
+}
